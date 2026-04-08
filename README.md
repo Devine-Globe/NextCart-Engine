@@ -121,12 +121,6 @@ This project can be extended with:
 
 ---
 
-## 📄 License
-
-Please refer to the original repository license before redistribution or commercial use.
-
----
-
 ## 🤝 Contributing
 
 Contributions are welcome!
@@ -149,7 +143,3 @@ git push origin feature/your-feature
 For any queries or issues, please contact the development team or raise an issue in this repository.
 
 ---
-
-## ⭐ Acknowledgement
-
-Special thanks to the open-source community for the base architecture and inspiration.
